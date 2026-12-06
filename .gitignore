@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Dataset
+Audio_Speech_Actors_01-24/
+
+# Trained model files
+*.keras
+*.h5
+
+# Python environments
+.venv/
+venv/
+env/
